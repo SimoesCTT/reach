@@ -4,7 +4,7 @@ Release:        1%{?dist}
 %global debug_package %{nil}
 Summary:        Cached reachability query for DMA-BUF buffers on i915
 
-License:        MIT
+License:        LicenseRef-Reach-Source-Available-1.0
 URL:            https://github.com/SimoesCTT/reach
 Source0:        %{url}/archive/v%{version}/%{name}-%{version}.tar.gz
 
@@ -30,6 +30,11 @@ test. reach adds a cache, because the ioctl is expensive, and a
 cost-class answer, because the ioctl cannot give one.
 
 
+
+Source-available licence: Linux distributions must obtain the author's
+prior written permission to package or redistribute this software.
+This package is published by the author; see LICENSING.md.
+
 %prep
 %autosetup
 
@@ -50,7 +55,7 @@ install -m 0644 include/reach.h %{buildroot}%{_includedir}/reach/
 %files
 %{_includedir}/reach
 %license LICENSE
-%doc README.md
+%doc README.md LICENSING.md
 %doc docs/audit/0001-reachability.md
 
 

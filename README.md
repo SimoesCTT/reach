@@ -71,3 +71,7 @@ Depends on chipmem (vendored from the-level).
 * Wed Nov 12 2026 Americo Simoes <amexsimoes@gmail.com> - 0.1.0-1
 - Initial package.
 EOF
+
+## License
+
+Reach is distributed under the Reach Source-Available Licence 1.0 (`LicenseRef-Reach-Source-Available-1.0`). Individuals may use it freely, including on Linux; Linux distributions must obtain the author's prior written permission to package or redistribute it. See `LICENSE` and `LICENSING.md`.
