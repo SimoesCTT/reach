@@ -1,5 +1,11 @@
 # reach — a cached reachability query for DMA-BUF buffers
 
+
+<!-- payhip-funnel -->
+> **▶ Get Linux Reach ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/YS60n?utm_source=github&utm_medium=readme&utm_campaign=reach) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 `reach` answers one question cheaply: **can this device reach this
 chipmem buffer, and will the access be zero-copy or copied?**
 
